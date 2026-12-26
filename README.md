@@ -1,6 +1,5 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" width="100%" alt="John Graham, fullstack engineer and startup CTO in Accra, Ghana. Career drawn as a git graph: Forhey 2018, Lastmal 2021, SigaSec 2023, ShepherdCircle 2025, Kredentic 2026.">
 </picture>
